@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games Hub</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-retro text-neon-green antialiased selection:bg-neon-green selection:text-black min-h-screen">
+
+    <main class="w-full max-w-md mx-auto relative z-10 flex flex-col items-center py-12 px-4 sm:px-6">
+
+        <!-- Header -->
+        <div class="mb-8 flex flex-col items-center w-full">
+            <div class="w-20 h-20 border-4 border-neon-green rounded-none flex items-center justify-center mb-4 bg-neon-dark retro-glow transition-all duration-300">
+                <i class="fa-solid fa-ghost text-4xl"></i>
+            </div>
+            <h1 class="text-4xl uppercase tracking-widest text-center">
+                SYS.ADMIN<span class="cursor-blink">_</span>
+            </h1>
+            <p class="text-xl text-green-700 mt-2 text-center">
+                Accessing game archives...
+            </p>
+        </div>
+
+        <!-- Featured Link (rendered by app.js) -->
+        <div id="featured-container" class="w-full mb-8"></div>
+
+        <!-- Links Container (rendered by app.js) -->
+        <div id="links-container" class="w-full flex flex-col gap-4"></div>
+
+        <!-- Footer -->
+        <footer class="mt-12 text-center text-lg text-green-800 border-t border-green-900 w-full pt-4">
+            <p>TERMINAL v2.4 // CONNECTION SECURE</p>
+        </footer>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
