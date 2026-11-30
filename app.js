@@ -45,6 +45,13 @@ const sections = [
                 badge: '[.BOOM]'
             },
             {
+                title: 'Snake',
+                subtitle: 'Eat, grow, and avoid your tail',
+                url: 'https://adrien.renggli.dev/Snake/',
+                icon: 'fa-solid fa-worm',
+                badge: '[.SYS]'
+            },
+            {
                 title: 'Game of Life',
                 subtitle: "Conway's cellular automaton",
                 url: 'https://adrien.renggli.dev/Game-Of-Life/',
@@ -62,13 +69,6 @@ const sections = [
                 url: 'https://adrien.renggli.dev/2048',
                 icon: 'fa-solid fa-chess-board',
                 badge: '[.EXE]',
-            },
-            {
-                title: 'Snake',
-                subtitle: 'Eat, grow, and avoid your tail',
-                url: 'https://adrien.renggli.dev/Snake/',
-                icon: 'fa-solid fa-worm',
-                badge: '[.SYS]'
             },
             {
                 title: 'Flappy Bird',
