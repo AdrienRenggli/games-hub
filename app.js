@@ -79,14 +79,51 @@ const sections = [
             },
         ],
     },
+    {
+        category: 'DIR: Multi-players',
+        links: [
+            {
+                title: 'Cards Against Humanity',
+                subtitle: 'Fill-in-the-blank (Mature Content)',
+                url: 'https://adrien.renggli.dev/Cards-Against-Humanity',
+                icon:
+                    `<svg viewBox="0 0 24 20" fill="none" aria-hidden="true">
+                        <rect x="1" y="4" width="11" height="14" rx="2" transform="rotate(-10 1 4)" fill="#0a0a0a" stroke="currentColor" stroke-width="1.6"/>
+                        <rect x="6" y="2" width="11" height="14" rx="2" fill="currentColor" stroke="currentColor" stroke-width="1.6"/>
+                        <rect x="11" y="3" width="11" height="14" rx="2" transform="rotate(10 11 3)" fill="#0a0a0a" stroke="currentColor" stroke-width="1.6"/>
+                    </svg>`,
+                badge: '[.fk]',
+            },
+        ],
+    },
 ];
 
 // Templates
+function renderIcon(icon, hoverScale = false) {
+    const scaleClass = hoverScale
+        ? 'group-hover:scale-110 transition-transform duration-300'
+        : '';
+    const trimmed = icon.trim();
+
+    // Inline SVG markup (inherits neon green & hover colors if using fill/stroke="currentColor")
+    if (trimmed.startsWith('<svg')) {
+        return `<span class="w-6 h-6 inline-flex items-center justify-center [&>svg]:w-full [&>svg]:h-full ${scaleClass}">${trimmed}</span>`;
+    }
+
+    // External .svg file path (e.g. 'icons/tetris.svg')
+    if (trimmed.endsWith('.svg') || trimmed.startsWith('/') || trimmed.startsWith('./') || trimmed.startsWith('http')) {
+        return `<img src="${trimmed}" alt="" class="w-6 h-6 object-contain ${scaleClass}">`;
+    }
+
+    // FontAwesome class (default)
+    return `<i class="${trimmed} text-2xl ${scaleClass}"></i>`;
+}
+
 function createFeaturedCard({ title, subtitle, url, icon }) {
     return `
         <a href="${url}" class="group relative flex items-center p-4 bg-neon-gray border-2 border-neon-green hover:bg-neon-green hover:text-black transition-all duration-300 retro-glow">
             <div class="mr-4 flex items-center justify-center w-12 h-12 border-2 border-neon-green group-hover:border-black transition-colors duration-300">
-                <i class="${icon} text-2xl"></i>
+                ${renderIcon(icon)}
             </div>
             <div class="flex flex-col flex-1">
                 <span class="font-bold text-2xl uppercase tracking-wide">${title}</span>
@@ -101,7 +138,7 @@ function createLinkCard({ title, subtitle, url, icon, badge = '[.EXE]' }) {
     return `
         <a href="${url}" class="group relative flex items-center p-4 bg-neon-dark border border-green-900 hover:border-neon-green hover:bg-neon-dim transition-all duration-300 retro-glow">
             <div class="mr-4 flex items-center justify-center w-10 h-10 text-neon-green">
-                <i class="${icon} text-2xl group-hover:scale-110 transition-transform duration-300"></i>
+                ${renderIcon(icon, true)}
             </div>
             <div class="flex flex-col flex-1">
                 <span class="text-2xl uppercase tracking-wide text-neon-green group-hover:text-white transition-colors">${title}</span>
