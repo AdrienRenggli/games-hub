@@ -83,9 +83,9 @@ const sections = [
         category: 'DIR: Multi-players',
         links: [
             {
-                title: 'Cards Against Humanity',
+                title: 'Deck Against Humanity',
                 subtitle: 'Fill-in-the-blank (Mature Content)',
-                url: 'https://adrien.renggli.dev/Cards-Against-Humanity',
+                url: 'https://adrien.renggli.dev/Deck-Against-Humanity',
                 icon:
                     `<svg viewBox="0 0 24 20" fill="none" aria-hidden="true">
                         <rect x="1" y="4" width="11" height="14" rx="2" transform="rotate(-10 1 4)" fill="#0a0a0a" stroke="currentColor" stroke-width="1.6"/>
