@@ -71,6 +71,13 @@ const sections = [
                 badge: '[.EXE]',
             },
             {
+                title: 'Sudoku',
+                subtitle: "Fill the grid",
+                url: 'https://adrien.renggli.dev/sudoku/',
+                icon: 'fa-solid fa-table-cells',
+                badge: '[.play]',
+            },
+            {
                 title: 'Flappy Bird',
                 subtitle: 'Tap to fly through endless pipes',
                 url: 'https://adrien.renggli.dev/Flappy-Bird/',
